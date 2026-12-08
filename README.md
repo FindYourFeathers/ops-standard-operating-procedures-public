@@ -1,5 +1,5 @@
 <!-- readme-standard: 2026-11-02 -->
-<img src="banner/banner.svg" alt="FindYourFeathers, procedures, the public copy: a road of six numbered stops in sage, lit one at a time." width="100%">
+<img src="banner/banner.svg" alt="FindYourFeathers, procedures, the public copy: a road of six numbered stops in plum, lit one at a time." width="100%">
 
 # <img src="assets/icons/scroll-text.svg" width="32" height="32" alt=""> FindYourFeathers · procedures, the public copy
 
@@ -7,9 +7,9 @@
 
 Set up as a gift by Christopher W ([@drasticstatic](https://github.com/drasticstatic)). Nothing here speaks for Heather yet.
 
-![Kind](https://img.shields.io/badge/Kind-public_copy-4f8a63?style=flat-square)
-![Edits](https://img.shields.io/badge/Pages-arrive_by_sync_only-1f3b2c?style=flat-square)
-![Changed](https://img.shields.io/badge/Changed-2026--12--07-3f6e51?style=flat-square)
+![Kind](https://img.shields.io/badge/Kind-public_copy-8c6aa0?style=flat-square)
+![Edits](https://img.shields.io/badge/Pages-arrive_by_sync_only-4b3657?style=flat-square)
+![Changed](https://img.shields.io/badge/Changed-2026--12--07-6d517d?style=flat-square)
 ![For](https://img.shields.io/badge/For-visitors-64748b?style=flat-square)
 
 <img src="assets/icons/map-pin.svg" width="16" height="16" alt=""> **You are here:** FindYourFeathers › `ops-standard-operating-procedures-public` · public · twin of `ops-standard-operating-procedures` (private): only the paths an owner lists arrive here
